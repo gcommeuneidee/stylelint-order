@@ -1,5 +1,5 @@
 {
-	"name": "@gcommeuneidee/stylelint-order",
+	"name": "stylelint-order",
 	"version": "7.1.0",
 	"description": "A collection of order related linting rules for Stylelint.",
 	"keywords": [
@@ -20,9 +20,6 @@
 		"index.js",
 		"!.DS_Store"
 	],
-	"publishConfig": {
-		"registry": "https://npm.pkg.github.com/"
-	},
 	"type": "module",
 	"exports": "./index.js",
 	"engines": {
